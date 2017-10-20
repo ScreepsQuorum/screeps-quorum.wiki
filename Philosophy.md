@@ -5,7 +5,7 @@ This project has no leaders and all votes are equal. The only way to get code me
 
 ## Embrace Downvotes
 
-Downvotes are rarely permanent and usually come with a reason. If one of your Pull Requests has been downvoted you should read the reasons why and see if you can improve the code. Once done chances are the new code will get voted it.
+Downvotes are rarely permanent and usually come with a reason. If one of your Pull Requests has been downvoted you should read the reasons why and see if you can improve the code. Once done chances are the new code will get voted in.
 
 
 ## Don't be a Jerk
