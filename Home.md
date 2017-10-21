@@ -1,5 +1,18 @@
 Welcome to the screeps-quorum wiki!
 
+## Meta
+
+* [[Philosophy]]
+  * [[Seek Consensus|Philosophy#seek-consensus]]
+  * [[Embrace Downvotes|Philosophy#embrace-downvotes]]
+  * [[Don't be a Jerk|Philosophy#dont-be-a-jerk]]
+  * [[Read the Code|Philosophy#read-the-code]]
+* [[Contributing|https://github.com/ScreepsQuorum/screeps-quorum/blob/master/CONTRIBUTING.md#contributing-to-screeps-quorum]]
+  * [[Reporting Bugs and Suggestion Enhancements|https://github.com/ScreepsQuorum/screeps-quorum/blob/master/CONTRIBUTING.md#reporting-bugs-and-suggesting-enhancements]]
+  * [[Planning Things Out|https://github.com/ScreepsQuorum/screeps-quorum/blob/master/CONTRIBUTING.md#planning-things-out]]
+  * [[Pull Requests|https://github.com/ScreepsQuorum/screeps-quorum/blob/master/CONTRIBUTING.md#pull-requests]]
+  * [[Third Party Services|https://github.com/ScreepsQuorum/screeps-quorum/blob/master/CONTRIBUTING.md#third-party-services]]
+
 ## Getting Started
 
 * [[Creating Programs]]
@@ -34,8 +47,3 @@ Welcome to the screeps-quorum wiki!
     * [[Monitor|Libraries#monitor]]
     * [[UUID|Libraries#uuid]]
   * [[thirdparty|Libraries#thirdparty]]
-* [[Philosophy]]
-  * [[Seek Consensus|Philosophy#seek-consensus]]
-  * [[Embrace Downvotes|Philosophy#embrace-downvotes]]
-  * [[Don't be a Jerk|Philosophy#dont-be-a-jerk]]
-  * [[Read the Code|Philosophy#read-the-code]]
