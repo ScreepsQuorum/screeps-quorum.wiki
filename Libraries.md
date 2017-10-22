@@ -40,6 +40,10 @@ The `qlib.market` functions supplement the existing market functions
 * `qlib.market.buyImmediately(resource, room, quantity)`
 * `qlib.market.getHighestMineralValue()` returns the cost of the highest valued base mineral (typically catalyst but it doesn't make that assumption).
 
+### Notify
+
+The `qlib.notify` library is a wrapper around the [screeps-notify](https://github.com/screepers/screeps_notify) project. It is used to send notifications to the [#quorum-logs](https://screeps.slack.com/messages/quorum-logs/) channel from the main Quorum account. When run as a bot on private servers it is a null operation.
+
 ## soslibrary
 
 ### cache
