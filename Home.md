@@ -42,6 +42,7 @@ Welcome to the screeps-quorum wiki!
     * [[Genome|Libraries#genome]]
     * [[Map|Libraries#map]]
     * [[Market|Libraries#market]]
+    * [[Notify|Libraries#notify]]
   * [[soslibrary|Libraries#soslibrary]]
     * [[Cache|Libraries#cache]]
     * [[Counter|Libraries#counter]]
