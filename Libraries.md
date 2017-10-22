@@ -70,7 +70,7 @@ The `qlib.notify` library is a wrapper around the [screeps-notify](https://githu
 
 ### uuid
 
-* `sos.lib.uuid.v4` returns a UUID following the `v4` standard. This is a big ugly version.
+* `sos.lib.uuid.v4` returns a UUID following the `v4` standard. This is a big ugly string.
 * `sos.lib.uuid.vs` returns a unique string that is guaranteed to be unique, even across shards.
 
 
