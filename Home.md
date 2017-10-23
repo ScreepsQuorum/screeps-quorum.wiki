@@ -32,6 +32,7 @@ Welcome to the screeps-quorum wiki!
     * [[Practical Room Level|Room-Management#practical-room-level]]
     * [[Direct Capability Checks|Room-Management#direct-capability-checks]]
     * [[Actual Room Level|Room-Management#actual-room-level]]
+* [[Room Layout]]
 * [[Memory Management]]
   * [[Memory|Memory-Management#memory]]
   * [[Segments|Memory-Management#segments]]
