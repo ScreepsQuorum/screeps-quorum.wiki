@@ -28,14 +28,14 @@ Welcome to the screeps-quorum wiki!
   * [[VRAM|Memory-Management#vram]]
 
 
-### Creeps
+## Creeps
 
 * [[Controlling Creeps]]
   * [[Creep Builds using Roles|Controlling-Creeps#creep-builds-using-roles]]
   * [[Creep Program|Controlling-Creeps#creep-program]]
   * [[Clusters|Controlling-Creeps#clusters]]
 
-### Rooms
+## Rooms
 
 * [[Room Management]]
   * [[Regulating Economy|Room-Management#regulating-economy]]
@@ -46,7 +46,7 @@ Welcome to the screeps-quorum wiki!
     * [[Actual Room Level|Room-Management#actual-room-level]]
 * [[Room Layout]]
 
-### [[Libraries]]
+## [[Libraries]]
 
 * [[qlib|Libraries#qlib]]
   * [[Events|Libraries#events]]
