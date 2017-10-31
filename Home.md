@@ -14,6 +14,7 @@ Welcome to the screeps-quorum wiki!
   * [[Pull Requests|https://github.com/ScreepsQuorum/screeps-quorum/blob/master/CONTRIBUTING.md#pull-requests]]
   * [[Third Party Services|https://github.com/ScreepsQuorum/screeps-quorum/blob/master/CONTRIBUTING.md#third-party-services]]
 
+
 ## System
 
 * [[Creating Programs]]
@@ -35,16 +36,17 @@ Welcome to the screeps-quorum wiki!
   * [[Creep Program|Controlling-Creeps#creep-program]]
   * [[Clusters|Controlling-Creeps#clusters]]
 
+
 ## Rooms
 
-* [[Room Management]]
-  * [[Regulating Economy|Room-Management#regulating-economy]]
-    * [[Economic States|Room-Management#economic-states]]
-  * [[Regulating Capabilities|Room-Management#regulating-capabilities]]
-    * [[Practical Room Level|Room-Management#practical-room-level]]
-    * [[Direct Capability Checks|Room-Management#direct-capability-checks]]
-    * [[Actual Room Level|Room-Management#actual-room-level]]
+* [[Regulating Economy|Room-Management#regulating-economy]]
+  * [[Economic States|Room-Management#economic-states]]
+* [[Regulating Capabilities|Room-Management#regulating-capabilities]]
+  * [[Practical Room Level|Room-Management#practical-room-level]]
+  * [[Direct Capability Checks|Room-Management#direct-capability-checks]]
+  * [[Actual Room Level|Room-Management#actual-room-level]]
 * [[Room Layout]]
+
 
 ## [[Libraries]]
 
