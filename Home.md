@@ -7,6 +7,7 @@ Welcome to the screeps-quorum wiki!
   * [[Embrace Downvotes|Philosophy#embrace-downvotes]]
   * [[Don't be a Jerk|Philosophy#dont-be-a-jerk]]
   * [[Read the Code|Philosophy#read-the-code]]
+* [[Voting]]
 * [[Readme|https://github.com/ScreepsQuorum/screeps-quorum/blob/master/README.md]]
 * [[Contributing|https://github.com/ScreepsQuorum/screeps-quorum/blob/master/CONTRIBUTING.md#contributing-to-screeps-quorum]]
   * [[Reporting Bugs and Suggestion Enhancements|https://github.com/ScreepsQuorum/screeps-quorum/blob/master/CONTRIBUTING.md#reporting-bugs-and-suggesting-enhancements]]
