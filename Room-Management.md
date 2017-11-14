@@ -10,12 +10,12 @@ Economy states are based off of how much energy is in storage. For rooms that do
 
 | Level              | Energy Levels (at PRL8) | Notes |
 |--------------------|-------------------------|-------|
-| ECONOMY_CRASHED    | < 15000   | Focus on energy, nothing else |
-| ECONOMY_FALTERING  | < 280000  | Only spend energy if it will help the room stabilize |
-| ECONOMY_DEVELOPING | < 300000  | Perform any required room functions but nothing beyond that |
-| ECONOMY_STABLE     | < 320000  | Allow larger energy sinks, such as controller upgrades |
-| ECONOMY_SURPLUS    | >= 320000 | Increase amount spent on energy sinks to try and lower level | 
-| ECONOMY_BURSTING   | >= 320000 (and storage >90% full) | Spend as much energy as possible |
+| ECONOMY_CRASHED    | < 15,000   | Focus on energy, nothing else |
+| ECONOMY_FALTERING  | < 280,000  | Only spend energy if it will help the room stabilize |
+| ECONOMY_DEVELOPING | < 300,000  | Perform any required room functions but nothing beyond that |
+| ECONOMY_STABLE     | < 320,000  | Allow larger energy sinks, such as controller upgrades |
+| ECONOMY_SURPLUS    | >= 320,000 | Increase amount spent on energy sinks to try and lower level | 
+| ECONOMY_BURSTING   | >= 320,000 (and storage >90% full) | Spend as much energy as possible |
 
 
 ### Economic Settings
