@@ -8,6 +8,16 @@ Quorum defines four economic states- `ECONOMY_CRASHED`, `ECONOMY_DEVELOPING`, `E
 
 Economy states are based off of how much energy is in storage. For rooms that do not have a storage the economy is locked at `ECONOMY_STABLE`.
 
+| Level              | Energy Levels (at PRL8) |
+|--------------------|---------|
+| ECONOMY_CRASHED    | < 15000 |
+| ECONOMY_FALTERING  | < 280000 |
+| ECONOMY_DEVELOPING | < 300000 |
+| ECONOMY_STABLE     | < 320000 |
+| ECONOMY_SURPLUS    | >= 320000 |
+| ECONOMY_BURSTING   | >= 320000 (and storage more than 90% full) |
+
+
 ### Economic Settings
 
 Quorum also has a system for defining what actions take place at each of those levels. Inside `src\extends\room\economy.js` a simple object exists which defines what room features can be enabled at each economy level-
