@@ -4,7 +4,7 @@ When adding new features that consume energy it is important to restrict them fr
 
 ### Economic States
 
-Quorum defines four economic states- `ECONOMY_CRASHED`, `ECONOMY_DEVELOPING`, `ECONOMY_STABLE`, `ECONOMY_SURPLUS`. These are integers, such that `ECONOMY_CRASHED < ECONOMY_DEVELOPING < ECONOMY_STABLE < ECONOMY_SURPLUS`. The current state of a room can be retrieved using `Room.prototype.getEconomyLevel`.
+Quorum defines multiple economic states which can be viewed in the table below. These are integers, such that `ECONOMY_CRASHED < ECONOMY_FALTERING < ECONOMY_DEVELOPING < ECONOMY_STABLE < ECONOMY_SURPLUS < ECONOMY_BURSTING`. The current state of a room can be retrieved using `Room.prototype.getEconomyLevel`.
 
 Economy states are based off of how much energy is in storage. For rooms that do not have a storage the economy is locked at `ECONOMY_STABLE`.
 
