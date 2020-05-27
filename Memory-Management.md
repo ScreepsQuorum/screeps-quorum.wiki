@@ -11,6 +11,6 @@ If you want to use segments you should probably use `VRAM` (read below). However
 
 ## VRAM
 
-`VRAM` is a wrapper built on top of segments. It's designed to minimize the number of stringify/parse calls. `sos.lib.getData(key)` returns the object saved in VRAM which should be manipulated directly. If the object is changed at all then `sos.lib.markDirty(key)` needs to be called to let the library know it needs to flush the data to a segment.
+`VRAM` is a wrapper built on top of segments. It's designed to minimize the number of stringify/parse calls. `sos.lib.vram.getData(key)` returns the object saved in VRAM which should be manipulated directly. If the object is changed at all then `sos.lib.vram.markDirty(key)` needs to be called to let the library know it needs to flush the data to a segment.
 
-To mark the segments for this specific piece of `VRAM` as critical call `sos.lib.clearData(key)`
+To mark the segments for this specific piece of `VRAM` as critical call `sos.vram.lib.markCritical(key)`. This will ensure that it is always loaded- however if too many are marked as critical then other data will not be able to load.
